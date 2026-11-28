@@ -41,7 +41,7 @@ const DATOS_RESPALDO = {
   datos: {
     whatsapp: "5493704641958",
     mensaje_whatsapp: "Hola Agos! Quiero consultar por un turno 💅",
-    link_reservas: "https://cal.com/agostina-sosa*nails",
+    link_reservas: "https://cal.com/agos-nails",
     link_resenas_google: "",
     instagram: "agostinasosa_ok",
     email: "agostinasosa678@gmail.com",
