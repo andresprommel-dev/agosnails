@@ -207,7 +207,17 @@ a { color: var(--violeta); }
   border-radius: var(--radio); box-shadow: var(--sombra); padding: .6rem 2rem;
 }
 .item { padding: 1rem 0; border-bottom: 1px solid rgba(212, 175, 124, .4); }
-.item:last-child { border-bottom: 0; }
+.item:last-child, .item:has(+ .menu-cat), .item:has(+ .menu-nota) { border-bottom: 0; }
+.menu-cat {
+  font-family: "Grenze Gotisch", serif; font-size: 1.9rem; color: var(--violeta);
+  text-align: center; padding: 1.4rem 0 .4rem; border-bottom: 2px solid var(--dorado);
+}
+.menu-cat:first-child { padding-top: .8rem; }
+.menu-cat span { color: var(--dorado); font-size: 1rem; vertical-align: middle; }
+.menu-nota {
+  font-size: .85rem; font-style: italic; color: #7a5a7f; text-align: center;
+  background: rgba(243, 225, 226, .7); border-radius: 12px; padding: .6rem 1rem; margin: .4rem 0 .8rem;
+}
 .item__linea { display: flex; align-items: baseline; gap: .6rem; }
 .item__nombre { font-family: "Cormorant Garamond", serif; font-size: 1.35rem; font-weight: 600; color: var(--violeta); }
 .item__estrella { color: var(--dorado); font-size: .9rem; }

@@ -9,12 +9,17 @@
 
 const DATOS_RESPALDO = {
   servicios: [
-    { nombre: "Semipermanente", descripcion: "Color duradero y brillo impecable por semanas.", detalle: "Diseño liso", precio: "$12 mil" },
-    { nombre: "Soft gel", descripcion: "Diseño a mano alzada, con terminación natural y resistente.", detalle: "Mano alzada", precio: "$16 mil" },
-    { nombre: "Soft gel full diseño", descripcion: "Strass, personalizado 3D y todo lo que imagines.", detalle: "Full diseño", precio: "$20 mil" },
-    { nombre: "Extensiones de gel", descripcion: "Largo y forma a tu gusto, full diseño o clásico.", detalle: "Full diseño o clásico", precio: "$22 mil" },
-    { nombre: "Kapping", descripcion: "Refuerzo sobre tu uña natural para que crezca fuerte y linda.", detalle: "Uña natural", precio: "Consultar" },
-    { nombre: "Diseño o strass", descripcion: "Sumale detalles a cualquier servicio: dorados, piedras, nail art.", detalle: "Por uña", precio: "$3 mil c/u" },
+    { categoria: "Manicura · manos", nombre: "Semipermanente", detalle: "Diseño liso", descripcion: "Color duradero y brillo impecable por semanas.", precio: "$18 mil" },
+    { categoria: "Manicura · manos", nombre: "Soft gel (tips)", detalle: "Full diseño", descripcion: "Largo y forma con tips, terminación natural y resistente.", precio: "$24 mil" },
+    { categoria: "Manicura · manos", nombre: "Extensión de uñas en gel", detalle: "Largo y forma a tu gusto", descripcion: "Construidas en gel, para lucir uñas largas y fuertes.", precio: "$26 mil" },
+    { categoria: "Manicura · manos", nombre: "Tratamiento de uñas naturales", detalle: "Onicofagia o crecimiento irregular", descripcion: "Tratamiento y seguimiento para que tus uñas crezcan sanas y parejas.", precio: "$21 mil" },
+    { categoria: "Manicura · manos", nombre: "Strass o diseño", detalle: "Extra, se suma a cualquier servicio", descripcion: "Piedras, dorados y detalles.", precio: "$3 mil" },
+    { categoria: "Manicura · manos", nombre: "Diseño a mano alzada", detalle: "Extra, se suma a cualquier servicio", descripcion: "Dibujos, figuras 3D y lo que imagines.", precio: "$3 mil" },
+    { categoria: "Pedicuría · pies", nombre: "", descripcion: "Los precios de pies son distintos porque se usan productos específicos.", detalle: "", precio: "" },
+    { categoria: "Pedicuría · pies", nombre: "Semipermanente", detalle: "Diseño liso", descripcion: "Color parejo y duradero.", precio: "$20 mil" },
+    { categoria: "Pedicuría · pies", nombre: "Semipermanente full diseño", detalle: "Full diseño", descripcion: "Con diseños, strass o detalles.", precio: "$22 mil" },
+    { categoria: "Pedicuría · pies", nombre: "Soft gel (tips de pies)", detalle: "Full diseño", descripcion: "Largo y forma con tips, full diseño.", precio: "$28 mil" },
+    { categoria: "Pedicuría · pies", nombre: "Tratamiento de uñas encarnadas", detalle: "Con aviso previo", descripcion: "Por la delicadeza de la salud de la uña, lo evaluamos antes.", precio: "Consultar" },
   ],
 
   // ⚠ Opiniones DE EJEMPLO: reemplazar por reseñas reales

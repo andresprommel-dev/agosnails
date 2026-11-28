@@ -77,7 +77,17 @@ function urlFoto(foto) {
 }
 
 function pintar({ servicios, opiniones, galeria, datos: d }) {
-  document.getElementById("lista-servicios").innerHTML = servicios.map(s => `
+  // Columna "categoria" (opcional): cada vez que cambia, se muestra como título (Manos, Pies…).
+  // Fila sin nombre pero con descripción: se muestra como aclaración dentro de esa categoría.
+  let cat = "";
+  document.getElementById("lista-servicios").innerHTML = servicios.map(s => {
+    let titulo = "";
+    if (s.categoria && s.categoria !== cat) {
+      cat = s.categoria;
+      titulo = `<li class="menu-cat"><span>✦</span> ${esc(cat)} <span>✦</span></li>`;
+    }
+    if (!s.nombre) return titulo + (s.descripcion ? `<li class="menu-nota">${esc(s.descripcion)}</li>` : "");
+    return titulo + `
     <li class="item">
       <div class="item__linea">
         <span class="item__nombre"><span class="item__estrella">✦</span> ${esc(s.nombre)}</span>
@@ -85,7 +95,8 @@ function pintar({ servicios, opiniones, galeria, datos: d }) {
         <span class="precio">${esc(s.precio)}</span>
       </div>
       <p class="item__detalle">${esc(s.detalle)}${s.detalle && s.descripcion ? " · " : ""}${esc(s.descripcion)}</p>
-    </li>`).join("");
+    </li>`;
+  }).join("");
 
   document.getElementById("lista-opiniones").innerHTML = opiniones.map(o => {
     const n = Math.max(0, Math.min(5, Math.round(Number(o.estrellas)) || 5));
